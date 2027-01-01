@@ -1,0 +1,380 @@
+[
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.6,
+    "min_area": 80,
+    "mean_f1": 0.7886949293433083,
+    "f1@0.5": 0.9035743973399833,
+    "f1@0.9": 0.4921030756442228,
+    "count_mae": 4.7
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.6,
+    "min_area": 40,
+    "mean_f1": 0.784643810305892,
+    "f1@0.5": 0.9033052761239992,
+    "f1@0.9": 0.4869636624923014,
+    "count_mae": 5.25
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.6,
+    "min_area": 80,
+    "mean_f1": 0.778112740037167,
+    "f1@0.5": 0.8948998554614908,
+    "f1@0.9": 0.4848234565352055,
+    "count_mae": 5.05
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.6,
+    "min_area": 20,
+    "mean_f1": 0.7773354995938262,
+    "f1@0.5": 0.8960194963444355,
+    "f1@0.9": 0.48172217709179527,
+    "count_mae": 6.9
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.5,
+    "min_area": 80,
+    "mean_f1": 0.7772072636192862,
+    "f1@0.5": 0.9075349613859318,
+    "f1@0.9": 0.41661448549363395,
+    "count_mae": 5.15
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.6,
+    "min_area": 40,
+    "mean_f1": 0.7746473113882641,
+    "f1@0.5": 0.8942956450623595,
+    "f1@0.9": 0.48088325495808626,
+    "count_mae": 5.85
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.5,
+    "min_area": 40,
+    "mean_f1": 0.7725247524752474,
+    "f1@0.5": 0.905940594059406,
+    "f1@0.9": 0.4121287128712871,
+    "count_mae": 5.2
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.5,
+    "min_area": 80,
+    "mean_f1": 0.7698317057968003,
+    "f1@0.5": 0.9029711198836484,
+    "f1@0.9": 0.4097236650737585,
+    "count_mae": 4.65
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.6,
+    "min_area": 20,
+    "mean_f1": 0.7693430656934307,
+    "f1@0.5": 0.889294403892944,
+    "f1@0.9": 0.4768856447688565,
+    "count_mae": 7.1
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.5,
+    "min_area": 40,
+    "mean_f1": 0.7651210504718917,
+    "f1@0.5": 0.9019286007386129,
+    "f1@0.9": 0.4050061551087402,
+    "count_mae": 5.4
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.5,
+    "min_area": 20,
+    "mean_f1": 0.7638510075310401,
+    "f1@0.5": 0.898025646244657,
+    "f1@0.9": 0.40667616527579886,
+    "count_mae": 6.55
+  },
+  {
+    "interior_threshold": 0.4,
+    "foreground_threshold": 0.4,
+    "min_area": 80,
+    "mean_f1": 0.7631778058007566,
+    "f1@0.5": 0.9138293400588483,
+    "f1@0.9": 0.32324506094997896,
+    "count_mae": 5.4
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.5,
+    "min_area": 80,
+    "mean_f1": 0.7592241023524555,
+    "f1@0.5": 0.8943458522492778,
+    "f1@0.9": 0.4048699958728848,
+    "count_mae": 5.0
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.5,
+    "min_area": 20,
+    "mean_f1": 0.7575573138567661,
+    "f1@0.5": 0.8942990464597281,
+    "f1@0.9": 0.4004869141813755,
+    "count_mae": 7.05
+  },
+  {
+    "interior_threshold": 0.4,
+    "foreground_threshold": 0.4,
+    "min_area": 40,
+    "mean_f1": 0.7563561076604555,
+    "f1@0.5": 0.9105590062111801,
+    "f1@0.9": 0.3184265010351967,
+    "count_mae": 5.1
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.5,
+    "min_area": 40,
+    "mean_f1": 0.7555373927257867,
+    "f1@0.5": 0.893338782182264,
+    "f1@0.9": 0.40130772374335916,
+    "count_mae": 6.0
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.4,
+    "min_area": 80,
+    "mean_f1": 0.7523670490093848,
+    "f1@0.5": 0.9059436913451513,
+    "f1@0.9": 0.3186652763295099,
+    "count_mae": 5.05
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.5,
+    "min_area": 20,
+    "mean_f1": 0.749777237748076,
+    "f1@0.5": 0.8878088294856217,
+    "f1@0.9": 0.3977318752531389,
+    "count_mae": 7.4
+  },
+  {
+    "interior_threshold": 0.4,
+    "foreground_threshold": 0.4,
+    "min_area": 20,
+    "mean_f1": 0.7488143908421914,
+    "f1@0.5": 0.9039247751430908,
+    "f1@0.9": 0.31479967293540473,
+    "count_mae": 5.3
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.4,
+    "min_area": 40,
+    "mean_f1": 0.7468807906114886,
+    "f1@0.5": 0.9034383364216596,
+    "f1@0.9": 0.3145974881614165,
+    "count_mae": 5.45
+  },
+  {
+    "interior_threshold": 0.3,
+    "foreground_threshold": 0.3,
+    "min_area": 80,
+    "mean_f1": 0.7455736319459116,
+    "f1@0.5": 0.9233044580604267,
+    "f1@0.9": 0.22691738854848936,
+    "count_mae": 4.45
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.4,
+    "min_area": 80,
+    "mean_f1": 0.745265780730897,
+    "f1@0.5": 0.9015780730897011,
+    "f1@0.9": 0.3127076411960133,
+    "count_mae": 4.6
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.4,
+    "min_area": 40,
+    "mean_f1": 0.7396968455551004,
+    "f1@0.5": 0.8996312986480951,
+    "f1@0.9": 0.30848013109381406,
+    "count_mae": 5.7
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.4,
+    "min_area": 20,
+    "mean_f1": 0.7389871873093349,
+    "f1@0.5": 0.8956680902989628,
+    "f1@0.9": 0.31075859263778727,
+    "count_mae": 6.55
+  },
+  {
+    "interior_threshold": 0.4,
+    "foreground_threshold": 0.3,
+    "min_area": 80,
+    "mean_f1": 0.7364533053515215,
+    "f1@0.5": 0.9150052465897168,
+    "f1@0.9": 0.2241343126967471,
+    "count_mae": 5.45
+  },
+  {
+    "interior_threshold": 0.3,
+    "foreground_threshold": 0.3,
+    "min_area": 40,
+    "mean_f1": 0.7361030328209389,
+    "f1@0.5": 0.9148317407561279,
+    "f1@0.9": 0.22309929372663068,
+    "count_mae": 3.7
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.4,
+    "min_area": 80,
+    "mean_f1": 0.7355610561056106,
+    "f1@0.5": 0.8931518151815182,
+    "f1@0.9": 0.3098184818481849,
+    "count_mae": 4.9
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.4,
+    "min_area": 20,
+    "mean_f1": 0.7327792418406649,
+    "f1@0.5": 0.892357591729171,
+    "f1@0.9": 0.3052908980336509,
+    "count_mae": 7.15
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.4,
+    "min_area": 40,
+    "mean_f1": 0.7313329250867524,
+    "f1@0.5": 0.8916105327617881,
+    "f1@0.9": 0.30659318228209836,
+    "count_mae": 6.25
+  },
+  {
+    "interior_threshold": 0.3,
+    "foreground_threshold": 0.3,
+    "min_area": 20,
+    "mean_f1": 0.7289252814738997,
+    "f1@0.5": 0.9113613101330603,
+    "f1@0.9": 0.21985670419651995,
+    "count_mae": 4.45
+  },
+  {
+    "interior_threshold": 0.4,
+    "foreground_threshold": 0.3,
+    "min_area": 40,
+    "mean_f1": 0.7280313984713902,
+    "f1@0.5": 0.9076637058458995,
+    "f1@0.9": 0.22061557529436068,
+    "count_mae": 4.95
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.3,
+    "min_area": 80,
+    "mean_f1": 0.726401333611169,
+    "f1@0.5": 0.9068555949156073,
+    "f1@0.9": 0.22171285684517608,
+    "count_mae": 5.05
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.4,
+    "min_area": 20,
+    "mean_f1": 0.725910931174089,
+    "f1@0.5": 0.8858299595141701,
+    "f1@0.9": 0.30404858299595144,
+    "count_mae": 7.5
+  },
+  {
+    "interior_threshold": 0.4,
+    "foreground_threshold": 0.3,
+    "min_area": 20,
+    "mean_f1": 0.7218954248366013,
+    "f1@0.5": 0.9027777777777778,
+    "f1@0.9": 0.2181372549019608,
+    "count_mae": 5.4
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.3,
+    "min_area": 80,
+    "mean_f1": 0.72,
+    "f1@0.5": 0.9024896265560165,
+    "f1@0.9": 0.21784232365145229,
+    "count_mae": 4.6
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.3,
+    "min_area": 40,
+    "mean_f1": 0.7196380834875592,
+    "f1@0.5": 0.9010898622249641,
+    "f1@0.9": 0.21879498252107754,
+    "count_mae": 5.65
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.3,
+    "min_area": 40,
+    "mean_f1": 0.7134670487106016,
+    "f1@0.5": 0.8976668031109292,
+    "f1@0.9": 0.21489971346704873,
+    "count_mae": 5.9
+  },
+  {
+    "interior_threshold": 0.5,
+    "foreground_threshold": 0.3,
+    "min_area": 20,
+    "mean_f1": 0.7122764227642276,
+    "f1@0.5": 0.8934959349593495,
+    "f1@0.9": 0.21626016260162603,
+    "count_mae": 6.7
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.3,
+    "min_area": 80,
+    "mean_f1": 0.7101216244073387,
+    "f1@0.5": 0.8942486085343228,
+    "f1@0.9": 0.21438878581735724,
+    "count_mae": 4.95
+  },
+  {
+    "interior_threshold": 0.6,
+    "foreground_threshold": 0.3,
+    "min_area": 20,
+    "mean_f1": 0.7065829451083654,
+    "f1@0.5": 0.8896090743366417,
+    "f1@0.9": 0.21267976503949768,
+    "count_mae": 7.35
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.3,
+    "min_area": 40,
+    "mean_f1": 0.7050183598531212,
+    "f1@0.5": 0.890248878008976,
+    "f1@0.9": 0.2121583027335781,
+    "count_mae": 6.3
+  },
+  {
+    "interior_threshold": 0.7,
+    "foreground_threshold": 0.3,
+    "min_area": 20,
+    "mean_f1": 0.6995145631067962,
+    "f1@0.5": 0.8838996763754045,
+    "f1@0.9": 0.21035598705501618,
+    "count_mae": 7.7
+  }
+]

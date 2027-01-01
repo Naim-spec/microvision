@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "steps": 300,
+    "patch": 192,
+    "batch": 4,
+    "width": 24,
+    "depth": 4,
+    "learning_rate": 0.001,
+    "images": 100,
+    "boundary_width": 2,
+    "seed": 0,
+    "evaluate_every": 150,
+    "evaluate_on": 8
+  },
+  "history": [
+    {
+      "step": 150,
+      "loss": 0.5671201767524083,
+      "mean_f1": 0.6560859188544153,
+      "f1@0.5": 0.8711217183770884,
+      "count_mae": 6.25
+    },
+    {
+      "step": 300,
+      "loss": 0.3065143970648448,
+      "mean_f1": 0.78992628992629,
+      "f1@0.5": 0.9127764127764127,
+      "count_mae": 6.5
+    }
+  ]
+}
